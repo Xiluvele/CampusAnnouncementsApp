@@ -1,0 +1,23 @@
+﻿@model List<CampusAnnouncementsApp.Models.Announcement>
+
+<h2>Campus Announcements</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Message</th>
+            <th>Date Posted</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Message</td>
+                <td>@item.DatePosted.ToShortDateString()</td>
+            </tr>
+        }
+    </tbody>
+</table>
